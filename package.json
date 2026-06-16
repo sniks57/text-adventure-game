@@ -1,0 +1,11 @@
+{
+"name": "text-adventure-game",
+"version": "1.0.0",
+"description": "Текстовая приключенческая игра",
+"main": "game.js",
+"scripts": {
+"start": "node game.js"
+},
+"keywords": ["game", "text-adventure", "rpg"],
+"license": "ISC"
+}
